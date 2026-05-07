@@ -1,0 +1,151 @@
+/* ═══════════════════════════════════════════════════════════════════
+   SpanSet Design System — Colors & Type
+   Industrial brand: lifting, load-control, height-safety, training.
+   Typeface: Roboto Condensed (700 / 500 / 400 / 300)
+   ═══════════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&display=swap');
+
+:root {
+  /* ── BRAND COLORS ─────────────────────────────────────────────── */
+  --ss-primary:    #004B73;   /* dominant brand teal — headers, CTAs, links */
+  --ss-primary-2:  #01334D;   /* footer bottom bar, hover-darker primary */
+  --ss-primary-tint: #E5EFF4; /* pale wash of primary, for hover bg */
+
+  /* ── NEUTRALS ─────────────────────────────────────────────────── */
+  --ss-black:    #000000;
+  --ss-text:     #212529;     /* body copy */
+  --ss-gray:     #848484;     /* secondary text, captions */
+  --ss-gray-mid: #C4C4C4;     /* disabled, dividers in figures */
+  --ss-border:   #DEDEDE;     /* card borders, table grid */
+  --ss-bg-gray:  #F6F6F6;     /* section bg, subtle zebra */
+  --ss-light-bg: #FCFAFA;     /* pale warm panel (PDP sidebar) */
+  --ss-white:    #FFFFFF;
+
+  /* ── ACCENTS / SEMANTIC ───────────────────────────────────────── */
+  --ss-warning:  #F4B400;     /* hi-vis (used sparingly) */
+  --ss-danger:   #8B2222;     /* phased-out badges, alerts */
+  --ss-success:  #2E7D32;     /* in-stock, certified */
+
+  /* ── TYPE — FAMILY ───────────────────────────────────────────── */
+  --ss-font:     'Roboto Condensed', 'Arial Narrow', sans-serif;
+  --ss-mono:     ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* ── TYPE SCALE ──────────────────────────────────────────────── */
+  --ss-fs-display: 56px;   /* hero h1 */
+  --ss-fs-h1:      32px;   /* page titles */
+  --ss-fs-h2:      24px;   /* section titles */
+  --ss-fs-h3:      18px;   /* card / component titles */
+  --ss-fs-body:    15px;   /* default paragraph */
+  --ss-fs-small:   13px;   /* meta, captions */
+  --ss-fs-micro:   11px;   /* eyebrow / kicker */
+
+  /* ── WEIGHTS ─────────────────────────────────────────────────── */
+  --ss-fw-light:   300;
+  --ss-fw-regular: 400;
+  --ss-fw-medium:  500;
+  --ss-fw-bold:    700;
+
+  /* ── SPACING ─────────────────────────────────────────────────── */
+  --ss-pad-page:  90px;     /* horizontal page padding (1440 design) */
+  --ss-gap-1:     4px;
+  --ss-gap-2:     8px;
+  --ss-gap-3:     12px;
+  --ss-gap-4:     16px;
+  --ss-gap-5:     24px;
+  --ss-gap-6:     32px;
+  --ss-gap-7:     48px;
+  --ss-gap-8:     72px;
+
+  /* ── RADII ───────────────────────────────────────────────────── */
+  /* SpanSet is sharp-edged. Most components use 0 radius. */
+  --ss-radius-0: 0;
+  --ss-radius-1: 2px;       /* very rare — small chips */
+
+  /* ── SHADOWS ─────────────────────────────────────────────────── */
+  --ss-shadow-card:  0 2px 8px rgba(0,0,0,0.08);
+  --ss-shadow-pop:   0 8px 32px rgba(0,0,0,0.14);
+  --ss-shadow-deep:  0 16px 48px rgba(0,0,0,0.18);
+
+  /* ── BORDERS ─────────────────────────────────────────────────── */
+  --ss-border-thin:  1px solid var(--ss-border);
+  --ss-accent-bar:   3px solid var(--ss-primary); /* under active tab */
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   SEMANTIC ELEMENT STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+body, html {
+  font-family: var(--ss-font);
+  color: var(--ss-text);
+  background: var(--ss-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 { font-family: var(--ss-font); font-size: var(--ss-fs-h1); font-weight: var(--ss-fw-bold); color: var(--ss-primary); line-height: 1.15; letter-spacing: -0.005em; }
+h2 { font-family: var(--ss-font); font-size: var(--ss-fs-h2); font-weight: var(--ss-fw-bold); color: var(--ss-text); line-height: 1.2; }
+h3 { font-family: var(--ss-font); font-size: var(--ss-fs-h3); font-weight: var(--ss-fw-bold); color: var(--ss-text); line-height: 1.3; }
+
+p { font-family: var(--ss-font); font-size: var(--ss-fs-body); color: var(--ss-text); line-height: 1.65; }
+
+small, .ss-meta { font-family: var(--ss-font); font-size: var(--ss-fs-small); color: var(--ss-gray); }
+
+.ss-eyebrow {
+  font-family: var(--ss-font);
+  font-size: var(--ss-fs-micro);
+  font-weight: var(--ss-fw-bold);
+  color: var(--ss-gray);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+a { color: var(--ss-primary); text-decoration: none; font-weight: var(--ss-fw-bold); }
+a:hover { color: var(--ss-primary-2); text-decoration: underline; }
+
+code {
+  font-family: var(--ss-mono);
+  font-size: 12px;
+  background: var(--ss-bg-gray);
+  padding: 2px 6px;
+  color: var(--ss-text);
+}
+
+/* ── Buttons ────────────────────────────────────────────────────── */
+.ss-btn {
+  font-family: var(--ss-font);
+  font-size: 15px;
+  font-weight: var(--ss-fw-bold);
+  letter-spacing: 0.02em;
+  padding: 11px 22px;
+  border: 1px solid var(--ss-primary);
+  background: var(--ss-primary);
+  color: var(--ss-white);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.ss-btn:hover { background: var(--ss-primary-2); border-color: var(--ss-primary-2); }
+.ss-btn--secondary { background: var(--ss-white); color: var(--ss-primary); }
+.ss-btn--secondary:hover { background: var(--ss-primary-tint); }
+.ss-btn--ghost { background: transparent; color: var(--ss-white); border-color: rgba(255,255,255,0.55); }
+.ss-btn--disabled { background: var(--ss-white); color: var(--ss-gray); border-color: var(--ss-border); cursor: not-allowed; }
+
+/* ── Form fields ────────────────────────────────────────────────── */
+.ss-input {
+  font-family: var(--ss-font);
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--ss-border);
+  background: var(--ss-white);
+  color: var(--ss-text);
+  outline: none;
+}
+.ss-input:focus { border-color: var(--ss-primary); }
+
+/* ── Card ───────────────────────────────────────────────────────── */
+.ss-card {
+  background: var(--ss-white);
+  border: var(--ss-border-thin);
+  padding: 20px;
+}
+.ss-card--feature { border-top: var(--ss-accent-bar); }
